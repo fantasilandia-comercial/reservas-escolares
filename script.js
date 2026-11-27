@@ -15,7 +15,7 @@ function filterPastDates(dateArray) {
 const availableDates = {
     // We apply the filter immediately to hardcoded arrays
     "Media Jornada": filterPastDates([]),
-    "Jornada Completa": filterPastDates([ "2026-12-01", "2026-12-22"]),
+    "Jornada Completa": filterPastDates([ "2026-12-22"]),
     "Fin de Semana": [] 
 };
 
